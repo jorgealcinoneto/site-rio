@@ -22,6 +22,8 @@ Configuração sugerida: **A4**, **frente e verso**, margens padrão. O CSS de i
 
 ## Domingos publicados
 
+- [29/11/2026 — 1º Domingo do Advento](https://anglicanario.com.br/folhetos/2026/11/29/)
+- [22/11/2026 — Cristo Rei do Universo](https://anglicanario.com.br/folhetos/2026/11/22/)
 - [15/11/2026 — 33º Domingo do Tempo Comum](https://anglicanario.com.br/folhetos/2026/11/15/)
 - [08/11/2026 — 32º Domingo do Tempo Comum](https://anglicanario.com.br/folhetos/2026/11/08/)
 - [18/10/2026 — 29º Domingo do Tempo Comum](https://anglicanario.com.br/folhetos/2026/10/18/)
