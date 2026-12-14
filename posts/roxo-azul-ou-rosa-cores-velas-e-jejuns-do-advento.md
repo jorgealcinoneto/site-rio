@@ -2,7 +2,7 @@
 title: "Roxo, azul ou rosa? Cores, velas e jejuns do Advento"
 date: 2026-12-14
 description: "Por que roxo, azul ou rosa no Advento? A história das cores litúrgicas, a vela de Gaudete, a coroa do Advento e as Têmporas de dezembro."
-cover: "/assets/advento-capa.jpg"
+cover: "/assets/advento-coroa-capa.jpg"
 author: "Igreja Anglicana Rio"
 ---
 
@@ -57,3 +57,5 @@ Para uma igreja jovem como a nossa, isso tem um peso especial. Este ano tivemos 
 ## No fim das contas
 
 Roxo ou azul, vela rosa ou não, nada disso é essencial à fé. Mas não é por isso que é inútil. As cores, as velas e os jejuns são como a moldura de um quadro: não são a pintura, mas ajudam a olhar para ela. E o que está no centro do quadro, no Advento, é sempre o mesmo: o Senhor que veio, que vem e que virá.
+
+<small>Imagem: coroa do Advento com três velas roxas e uma rosa. Foto de Jonathunder, CC BY-SA 3.0, via [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:AdventCandles.jpg) (recortada).</small>
