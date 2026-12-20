@@ -22,6 +22,7 @@ Configuração sugerida: **A4**, **frente e verso**, margens padrão. O CSS de i
 
 ## Domingos publicados
 
+- [20/12/2026 — 4º Domingo do Advento](https://anglicanario.com.br/folhetos/2026/12/20/)
 - [13/12/2026 — 3º Domingo do Advento](https://anglicanario.com.br/folhetos/2026/12/13/)
 - [06/12/2026 — 2º Domingo do Advento](https://anglicanario.com.br/folhetos/2026/12/06/)
 - [29/11/2026 — 1º Domingo do Advento](https://anglicanario.com.br/folhetos/2026/11/29/)
