@@ -234,13 +234,13 @@ function Hero() {
     <header className="hero-site" id="topo" data-screen-label="01 Hero">
       <div className="hero-site__bg" aria-hidden="true">
         <img
-          src="assets/hero-altar.jpg"
+          src="assets/hero-altar-advento.jpg"
           alt=""
           width="1440"
           height="1920"
           fetchpriority="high"
           decoding="async"
-          style={{ objectPosition: "center 62%" }}
+          style={{ objectPosition: "62% 55%" }}
         />
       </div>
       <div className="hero-site__overlay" />
